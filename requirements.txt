@@ -1,0 +1,2 @@
+# La aplicacion no usa dependencias externas: solo la libreria estandar de Python.
+# PyInstaller solo es necesario para compilar el .exe (ver build_exe.bat).
