@@ -50,7 +50,7 @@
 ## Instalación
 
 ```bash
-git clone https://github.com/DevAlezzinMontana/mlo-ubi-extractor.git
+git clone https://github.com/AlezzinMontaD3LL/mlo-ubi-extractor.git
 cd mlo-ubi-extractor
 python app.py
 ```
@@ -161,6 +161,6 @@ Distribuido bajo licencia **MIT**. Consulta [LICENSE](LICENSE).
 
 **© 2026 AlezzinMontana.DLL**
 
-Hecho por [AlezzinMontana.DLL](https://github.com/DevAlezzinMontana)
+Hecho por [AlezzinMontana.DLL](https://github.com/AlezzinMontaD3LL)
 
 </div>
